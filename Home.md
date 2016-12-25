@@ -1,0 +1,2 @@
+Welcome to the Blog-Template wiki!
+I started this on Christmas Eve. It is useful for devs who want to make a blog, with minimal difficulty. This template is material design friendly, and I plan to add features, such as a menu and a scrolling navbar in the near future. Thanks for using my template, please feel free to leave a star if it has been useful to you 😄 🎉 ⭐️ 
